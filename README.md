@@ -1,6 +1,8 @@
 # TBH Companion
 
-[![GitHub Downloads](https://img.shields.io/github/downloads/preschian/tbh-presence/total)](https://github.com/preschian/tbh-presence/releases)
+[English](README.md) | [简体中文](README.zh-CN.md)
+
+[![GitHub Downloads](https://img.shields.io/github/downloads/6fafafafafafa/tbh-presence/total)](https://github.com/6fafafafafafa/tbh-presence/releases)
 
 A tray companion for **TaskBarHero**: shows your progress on Discord, and
 automates the game's idle chores.
@@ -31,6 +33,7 @@ automates the game's idle chores.
   - **Synthesis** — cube synthesis for Equipment / Materials / Accessories, up
     to a rarity cap and a target recipe level.
   - **Runes** — auto-upgrades runes.
+- **Interface language** — switch between English and Simplified Chinese in Status & Settings.
 - **Scheduled restart** — optionally close and relaunch TaskBarHero after N days
   of uptime, to shed RAM on long idle sessions. In both editions.
 - **Self-update** — tells you when a game patch has left the mods behind, and
