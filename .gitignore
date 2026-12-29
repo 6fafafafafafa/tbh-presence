@@ -1,0 +1,18 @@
+# runtime output
+state.json
+cache.json
+*.log
+
+# build output
+TbhCompanion.exe
+TbhCompanion-Presence.exe
+src/Version.g.cs
+autosynth/bin/
+autosynth/obj/
+
+# local dump / reverse-engineering tools (not shipped)
+.tools/
+_dump/
+
+# local agent memory / scratch
+.workbuddy-ai/
