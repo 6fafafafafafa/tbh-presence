@@ -6,6 +6,9 @@
 
 **TaskBarHero** 的托盘伴侣工具：在 Discord 上显示你的游戏进度，并自动完成游戏里的挂机日常。
 
+> 本项目基于原作者 [preschian](https://github.com/preschian) 的 [preschian/tbh-presence](https://github.com/preschian/tbh-presence)。
+> 本仓库在其基础上增加了简体中文 / English 界面、**自动存仓**功能，以及简化后的**腐蚀**功能。
+
 ![状态与设置窗口](docs/settings-window.png)
 
 ## 功能
@@ -77,3 +80,8 @@
 自动化产出物品违反了 TaskBarHero 的服务条款（条款禁止在物品产出过程中使用「宏或自动程序」），原则上可能导致物品被回收或账号被封禁 — 尤其是可在 MarketPlace 交易的物品。如果你不愿承担该风险，请使用 `TbhCompanion-Presence.exe`。
 
 状态显示功能只*读取*游戏内存，不属于游戏修改。自动化 Mod 只是按下游戏自身的界面按钮，不修改其他任何内容；它是可选启用的，且仅在安装了 BepInEx 时生效。使用风险自负。
+
+## 致谢
+
+- 原项目：[preschian/tbh-presence](https://github.com/preschian/tbh-presence)，作者 [preschian](https://github.com/preschian) — 伴侣程序、BepInEx 插件及文档均源自该项目。
+- 本仓库的改动：简体中文 / English 界面、自动存仓功能、简化后的腐蚀功能（使用 Cube 自带的自动放入），以及对应的 README 更新。

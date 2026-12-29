@@ -7,6 +7,9 @@
 A tray companion for **TaskBarHero**: shows your progress on Discord, and
 automates the game's idle chores.
 
+> Based on the original project [preschian/tbh-presence](https://github.com/preschian/tbh-presence) by [preschian](https://github.com/preschian).
+> This fork adds the Simplified Chinese / English UI, the **Auto Stash** phase, and a simplified **Corrosion** phase.
+
 ![The Status & Settings window](docs/settings-window.png)
 
 ## Features
@@ -116,3 +119,8 @@ The presence feature only ever *reads* the game's memory and is not a game
 modification. The automation mod presses the game's own UI buttons and changes
 nothing else; it is opt-in and only active when BepInEx is installed. Use at
 your own risk.
+
+## Credits
+
+- Original project: [preschian/tbh-presence](https://github.com/preschian/tbh-presence) by [preschian](https://github.com/preschian) — the companion app, BepInEx plugin, and documentation all originate there.
+- Changes in this fork: Simplified Chinese / English UI, Auto Stash phase, simplified Corrosion phase (uses the Cube's own auto-fill), and the matching README updates.
